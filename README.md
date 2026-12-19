@@ -17,6 +17,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
 ## Greedy
 |  |
 | ------- |
@@ -33,4 +34,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
