@@ -24,6 +24,7 @@ My LeetCode and GFG solutions in C++
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Sorting
@@ -37,6 +38,7 @@ My LeetCode and GFG solutions in C++
 ## String
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Bit Manipulation
 |  |
@@ -45,10 +47,12 @@ My LeetCode and GFG solutions in C++
 ## Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [2104-sum-of-subarray-ranges](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [2104-sum-of-subarray-ranges](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Prefix Sum
 |  |
