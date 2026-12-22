@@ -13,6 +13,7 @@ My LeetCode and GFG solutions in C++
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 | [2104-sum-of-subarray-ranges](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
+| [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Binary Search
 |  |
@@ -105,4 +106,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 <!---LeetCode Topics End-->
