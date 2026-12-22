@@ -46,6 +46,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -71,6 +72,7 @@ My LeetCode and GFG solutions in C++
 ## Hash Table
 |  |
 | ------- |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
@@ -99,4 +101,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 <!---LeetCode Topics End-->
