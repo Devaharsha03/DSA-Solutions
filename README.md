@@ -50,6 +50,7 @@ My LeetCode and GFG solutions in C++
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
@@ -77,6 +78,7 @@ My LeetCode and GFG solutions in C++
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
+| [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
@@ -110,6 +112,7 @@ My LeetCode and GFG solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 ## Knapsack Problem
