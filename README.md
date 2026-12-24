@@ -123,4 +123,12 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
