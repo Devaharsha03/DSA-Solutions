@@ -57,6 +57,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Stack
 |  |
 | ------- |
@@ -88,10 +89,12 @@ My LeetCode and GFG solutions in C++
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 ## Design
 |  |
@@ -127,6 +130,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
