@@ -47,6 +47,7 @@ My LeetCode and GFG solutions in C++
 ## String
 |  |
 | ------- |
+| [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -129,10 +130,15 @@ My LeetCode and GFG solutions in C++
 ## Math
 |  |
 | ------- |
+| [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 <!---LeetCode Topics End-->
