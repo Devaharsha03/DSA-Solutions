@@ -17,6 +17,7 @@ My LeetCode and GFG solutions in C++
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Binary Search
 |  |
@@ -43,6 +44,7 @@ My LeetCode and GFG solutions in C++
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +93,7 @@ My LeetCode and GFG solutions in C++
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -150,4 +153,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
