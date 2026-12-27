@@ -111,6 +111,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Design
 |  |
 | ------- |
@@ -133,6 +134,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 ## Knapsack Problem
 |  |
@@ -160,4 +162,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Memoization
+|  |
+| ------- |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 <!---LeetCode Topics End-->
