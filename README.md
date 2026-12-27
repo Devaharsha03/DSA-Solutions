@@ -149,6 +149,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
+| [0390-elimination-game](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0390-elimination-game) |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
@@ -158,6 +159,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
+| [0390-elimination-game](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0390-elimination-game) |
 ## Simulation
 |  |
 | ------- |
