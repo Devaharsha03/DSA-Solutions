@@ -7,6 +7,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
@@ -24,6 +25,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Divide and Conquer
@@ -51,6 +53,7 @@ My LeetCode and GFG solutions in C++
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
