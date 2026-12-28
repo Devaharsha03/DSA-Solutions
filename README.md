@@ -18,6 +18,7 @@ My LeetCode and GFG solutions in C++
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Binary Search
 |  |
@@ -84,6 +85,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Hash Table
 |  |
