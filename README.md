@@ -141,6 +141,7 @@ My LeetCode and GFG solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0233-number-of-digit-one](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0233-number-of-digit-one) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -157,6 +158,7 @@ My LeetCode and GFG solutions in C++
 ## Math
 |  |
 | ------- |
+| [0233-number-of-digit-one](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0233-number-of-digit-one) |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0319-bulb-switcher](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0319-bulb-switcher) |
 | [0390-elimination-game](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0390-elimination-game) |
@@ -168,6 +170,7 @@ My LeetCode and GFG solutions in C++
 ## Recursion
 |  |
 | ------- |
+| [0233-number-of-digit-one](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0233-number-of-digit-one) |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0390-elimination-game](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0390-elimination-game) |
 ## Simulation
