@@ -10,6 +10,7 @@ My LeetCode and GFG solutions in C++
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
@@ -26,6 +27,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Divide and Conquer
@@ -95,6 +97,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -133,10 +136,12 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
