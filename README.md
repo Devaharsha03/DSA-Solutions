@@ -65,6 +65,7 @@ My LeetCode and GFG solutions in C++
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
+| [1745-palindrome-partitioning-iv](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1745-palindrome-partitioning-iv) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
@@ -143,6 +144,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0233-number-of-digit-one](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0233-number-of-digit-one) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1745-palindrome-partitioning-iv](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1745-palindrome-partitioning-iv) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
