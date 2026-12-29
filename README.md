@@ -8,6 +8,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -35,6 +36,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -47,6 +49,7 @@ My LeetCode and GFG solutions in C++
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
@@ -128,6 +131,7 @@ My LeetCode and GFG solutions in C++
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 ## Counting
 |  |
@@ -183,4 +187,8 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
