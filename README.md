@@ -19,6 +19,7 @@ My LeetCode and GFG solutions in C++
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -79,6 +80,7 @@ My LeetCode and GFG solutions in C++
 | [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
 |  |
 | ------- |
@@ -152,6 +154,7 @@ My LeetCode and GFG solutions in C++
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 ## Knapsack Problem
 |  |
@@ -191,4 +194,16 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
