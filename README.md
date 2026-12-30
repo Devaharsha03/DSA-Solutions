@@ -10,6 +10,7 @@ My LeetCode and GFG solutions in C++
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
+| [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
@@ -52,6 +53,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
