@@ -9,6 +9,7 @@ My LeetCode and GFG solutions in C++
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0134-gas-station](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0134-gas-station) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
@@ -45,6 +46,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0134-gas-station) |
+| [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
@@ -54,6 +56,7 @@ My LeetCode and GFG solutions in C++
 ## Sorting
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
@@ -69,6 +72,7 @@ My LeetCode and GFG solutions in C++
 ## String
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
