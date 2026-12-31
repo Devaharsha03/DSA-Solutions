@@ -7,6 +7,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0134-gas-station) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
@@ -72,6 +73,7 @@ My LeetCode and GFG solutions in C++
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0273-integer-to-english-words](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0273-integer-to-english-words) |
 | [0402-remove-k-digits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0402-remove-k-digits) |
@@ -129,6 +131,7 @@ My LeetCode and GFG solutions in C++
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 ## Breadth-First Search
@@ -219,4 +222,12 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
