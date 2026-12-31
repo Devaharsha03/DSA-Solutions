@@ -12,6 +12,7 @@ My LeetCode and GFG solutions in C++
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0980-unique-paths-iii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0980-unique-paths-iii) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
@@ -91,6 +92,7 @@ My LeetCode and GFG solutions in C++
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0191-number-of-1-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [0980-unique-paths-iii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0980-unique-paths-iii) |
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
@@ -226,8 +228,14 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
+| [0980-unique-paths-iii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0980-unique-paths-iii) |
 ## Matrix
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0079-word-search) |
+| [0980-unique-paths-iii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0980-unique-paths-iii) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
