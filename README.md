@@ -22,6 +22,7 @@ My LeetCode and GFG solutions in C++
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -53,6 +54,7 @@ My LeetCode and GFG solutions in C++
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Sorting
@@ -63,6 +65,7 @@ My LeetCode and GFG solutions in C++
 | [1288-remove-covered-intervals](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -150,6 +153,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2512-reward-top-k-students](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2512-reward-top-k-students) |
 ## Counting
 |  |
@@ -215,6 +219,7 @@ My LeetCode and GFG solutions in C++
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1791-find-center-of-star-graph) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Devaharsha03/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
