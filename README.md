@@ -85,6 +85,7 @@ My LeetCode and GFG solutions in C++
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1745-palindrome-partitioning-iv](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1745-palindrome-partitioning-iv) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -122,6 +123,7 @@ My LeetCode and GFG solutions in C++
 | [1177-can-make-palindrome-from-substring](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1177-can-make-palindrome-from-substring) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1993-operations-on-tree](https://github.com/Devaharsha03/DSA-Solutions/tree/master/1993-operations-on-tree) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Devaharsha03/DSA-Solutions/tree/master/2262-total-appeal-of-a-string) |
